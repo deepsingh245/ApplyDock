@@ -21,7 +21,8 @@ export default defineConfig({
         configure: (proxy) => proxy.on("proxyReq", (request) => request.removeHeader("origin")),
       },
     },
-    allowedHosts: ["c6e9-150-242-85-14.ngrok-free.app"]
+    // A leading dot allows the domain and every subdomain, so a new random ngrok address needs no config change.
+    allowedHosts: [".ngrok-free.app", ".ngrok-free.dev", ".ngrok.app", ".ngrok.dev"],
   },
   build: { outDir: "dist", emptyOutDir: true, assetsInlineLimit: 0, chunkSizeWarningLimit: 1200 },
   test: {
