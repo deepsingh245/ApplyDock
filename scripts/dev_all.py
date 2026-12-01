@@ -24,7 +24,7 @@ WEB_PORT = 5173
 # Optional: pin ngrok to one address (override with --ngrok-url or APPLYDOCK_NGROK_URL). It must be the domain
 # shown under Domains in your ngrok dashboard (a free account gets exactly one). An address that is not yours is
 # refused by ngrok, and if ngrok ends up on any other address this script stops it.
-NGROK_URL = os.environ.get("APPLYDOCK_NGROK_URL", "")
+NGROK_URL = os.environ.get("APPLYDOCK_NGROK_URL", "https://uncreeping-yung-superthankfully.ngrok-free.dev")
 MIN_PUBLIC_KEY_LENGTH = 24
 
 
